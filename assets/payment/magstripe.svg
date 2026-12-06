@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="21.9115" height="763.283" viewBox="0 0 21.9115 763.283" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path id="magstripe-2" d="M0 2.00476e-05H4.81522C6.21759 -0.00334738 7.5882 0.417584 8.74695 1.20751L14.1659 4.90363C15.053 5.51931 15.7939 6.32259 16.3359 7.25653C16.878 8.19047 17.2079 9.2322 17.3025 10.3079L21.0133 49.8165C21.6023 56.2368 21.9017 62.667 21.9115 69.107V755.759C21.9115 756.747 21.7169 757.725 21.3387 758.638C20.9606 759.551 20.4063 760.381 19.7076 761.079C19.0088 761.778 18.1793 762.332 17.2664 762.711C16.3534 763.089 15.3749 763.283 14.3868 763.283H0V2.00476e-05Z" fill="url(#paint0_radial_0_164)"/>
+<defs>
+<radialGradient id="paint0_radial_0_164" cx="0" cy="0" r="1" gradientTransform="matrix(0 -370.409 160.564 7.34183 11.0323 393.922)" gradientUnits="userSpaceOnUse">
+<stop offset="0.64015"/>
+<stop offset="1" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>

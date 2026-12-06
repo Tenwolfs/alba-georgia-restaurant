@@ -1,0 +1,9 @@
+.restaurant-identity{display:flex;align-items:center;min-width:0;margin-right:20px}
+.restaurant-logo{width:200px;height:100px;object-fit:contain;flex-shrink:0;margin-right:22px}
+.restaurant-identity h1{max-width:330px;font-size:23px}
+.topbar{padding:10px 0 16px}
+.brand strong{font-size:19px}
+@media(max-width:1100px){.restaurant-logo{width:160px;height:80px;margin-right:16px}.restaurant-identity h1{font-size:20px;max-width:230px}.brand strong{font-size:15px}.brand{font-size:15px}.header-right{margin-left:0}}
+@media(max-width:800px){.restaurant-logo{width:145px;height:73px;margin-right:12px}.restaurant-identity h1{font-size:18px}.header-right{display:none}.brand span{font-size:12px}.brand strong{font-size:13px}}
+@media(max-width:650px){.restaurant-logo{width:140px;height:70px;margin-right:13px}.restaurant-identity h1{font-size:18px}.restaurant-identity{margin:0}.topbar{padding:10px 0 14px}}
+@media(max-width:370px){.restaurant-logo{width:120px;height:60px}.restaurant-identity h1{font-size:16px}}

@@ -1,0 +1,12 @@
+(function(root){
+  'use strict';
+  var memo={},matrix=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5];
+  function dither(canvas){var context=canvas.getContext('2d'),im=context.getImageData(0,0,canvas.width,canvas.height),data=im.data;
+    for(var y=0;y<canvas.height;y++)for(var x=0;x<canvas.width;x++){var i=(y*canvas.width+x)*4,a=data[i+3]/255,l=(data[i]*.2126+data[i+1]*.7152+data[i+2]*.0722)*a+255*(1-a),threshold=(matrix[(y%4)*4+x%4]+.5)*16*.82,v=l<threshold?0:255;data[i]=data[i+1]=data[i+2]=v;data[i+3]=255;}
+    context.putImageData(im,0,0);return canvas.toDataURL('image/png');
+  }
+  function emoji(value){var k='emoji:'+value;if(memo[k])return memo[k];try{var c=document.createElement('canvas');c.width=c.height=144;var g=c.getContext('2d');g.fillStyle='white';g.fillRect(0,0,144,144);g.font='112px "Apple Color Emoji","Segoe UI Emoji",sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText(value,72,79);var im=g.getImageData(0,0,144,144),d=im.data;for(var i=0;i<d.length;i+=4){var a=d[i+3]/255,l=(d[i]*.2126+d[i+1]*.7152+d[i+2]*.0722)*a+255*(1-a),v=Math.round(Math.max(0,Math.min(255,(l-128)*1.3+128))/51)*51;d[i]=d[i+1]=d[i+2]=v;d[i+3]=255;}g.putImageData(im,0,0);return memo[k]=c.toDataURL('image/png');}catch(e){return '';}}
+  function logo(src){if(memo[src])return Promise.resolve(memo[src]);return new Promise(function(resolve){var img=new Image();img.onload=function(){try{var c=document.createElement('canvas');c.width=480;c.height=Math.round(img.height/img.width*480);var g=c.getContext('2d');g.fillStyle='white';g.fillRect(0,0,c.width,c.height);g.drawImage(img,0,0,c.width,c.height);resolve(memo[src]=dither(c));}catch(e){resolve('');}};img.onerror=function(){resolve('');};img.src=src;});}
+  function prepare(zone,src){return logo(src).then(function(data){Array.prototype.forEach.call(zone.querySelectorAll('[data-print-logo]'),function(img){if(data){img.src=data;img.hidden=false;}else img.hidden=true;});Array.prototype.forEach.call(zone.querySelectorAll('[data-print-emoji]'),function(img){var data=emoji(img.getAttribute('data-print-emoji'));if(data){img.src=data;img.hidden=false;}else img.hidden=true;});return Promise.all(Array.prototype.map.call(zone.querySelectorAll('img'),function(img){if(img.hidden||img.complete)return Promise.resolve();return new Promise(function(resolve){img.onload=resolve;img.onerror=resolve;});}));});}
+  root.RestoPrint={prepare:prepare,emoji:emoji,logo:logo};
+}(window));

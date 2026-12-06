@@ -1,0 +1,70 @@
+html,body{height:100%;width:100%;overflow:hidden}
+body{overscroll-behavior:none}
+.app-shell{height:var(--app-height,100vh);min-height:0;width:100%;overflow:hidden}
+.rail{height:100%;overflow:auto}
+.main-shell{height:100%;display:flex;flex-direction:column;overflow:hidden}
+.topbar{flex-shrink:0;margin-bottom:20px}
+.workspace{flex:1;min-height:0;display:flex;flex-direction:column;overflow:hidden;outline:none}
+.workspace>.heading,.workspace>.table-select,.workspace>.categories{flex-shrink:0}
+.workspace>.split{flex:1;min-height:0;overflow:hidden}
+.workspace>.heading{margin-bottom:18px}
+.view-salle .split>section,.view-commande .split>section{min-height:0;display:flex;flex-direction:column;overflow:hidden}
+.view-salle .floor{flex:1;min-height:0;display:flex;flex-direction:column;overflow:hidden;background-color:#e7edf0;background-image:linear-gradient(45deg,rgba(255,255,255,.3) 25%,transparent 25%,transparent 75%,rgba(255,255,255,.3) 75%),linear-gradient(45deg,rgba(255,255,255,.3) 25%,transparent 25%,transparent 75%,rgba(255,255,255,.3) 75%);background-size:50px 50px;background-position:0 0,25px 25px}
+.view-salle .floor-label{flex-shrink:0;margin-bottom:8px}
+.view-salle .table-grid{flex:1;min-height:0;padding:4px;grid-gap:10px 12px;overflow:auto;align-items:center;grid-template-columns:repeat(3,minmax(0,1fr))}
+.table-btn{padding:3px;min-height:0}
+.table-top{min-height:0;padding:7px 4px 8px;border-color:transparent;border-radius:20px;background:rgba(255,255,255,.54);box-shadow:none}
+.table-top:before,.table-top:after{display:none}
+.table-top.occupied{background:rgba(255,239,181,.83);border-color:#d4b455}
+.table-top.ready{background:#ffdfd2;border-color:#c77a68}
+.table-btn.selected .table-top{outline:2px solid var(--ink);outline-offset:1px;transform:none}
+.table-sprite{width:96px;height:96px;max-width:100%;object-fit:contain;display:block;margin:0 auto 2px}
+.table-number{font-size:16px;line-height:1.2}
+.table-state{font-size:12px;margin-top:3px}
+.table-seats{font-size:12px;margin-top:5px}
+.table-amount{margin-top:2px;font-size:12px}
+.floor-door{display:none}
+.view-salle .welcome-strip{flex-shrink:0;margin-top:15px;padding:12px 16px}
+.view-salle .side-panel,.view-commande .side-panel{max-height:100%;overflow:auto;-webkit-overflow-scrolling:touch;position:static}
+.view-commande .menu-grid{overflow:auto;min-height:0;padding:2px 3px 8px 2px;-webkit-overflow-scrolling:touch;align-content:start}
+.view-commande .categories{flex-shrink:0}
+.view-menu>.section-box,.view-cuisine>.kitchen-grid,.view-cuisine>.section-box,.view-reglages>.two-col{flex:1;min-height:0;overflow:auto;-webkit-overflow-scrolling:touch}
+.view-menu>.section-box{margin-bottom:0}
+.view-cuisine>.kitchen-grid{align-content:start;padding-bottom:5px}
+.app-footer{flex-shrink:0;margin:13px 0 12px}
+.sound-toggle{display:block;border:1px solid var(--line);border-radius:8px;background:white;padding:6px 10px;min-height:36px;font-size:12px;font-weight:650;margin:0 0 6px auto}
+.cut-label{display:none}
+.receipt-logo{display:block;width:220px;max-width:100%;height:auto;margin:0 auto 12px;filter:grayscale(1)}
+.receipt-item{display:flex;align-items:center;min-width:0}
+.receipt-dish{width:45px;height:45px;flex-shrink:0;margin-right:10px;image-rendering:auto}
+.receipt .receipt-line{align-items:center}
+.receipt-title h3{font-size:18px}
+.card-terminal{width:186px;background:#253e48;border-radius:20px;padding:17px 17px 14px;margin:0 auto 20px;box-shadow:0 5px 13px rgba(25,60,75,.14)}
+.terminal-screen{background:#e8f4dc;color:#244b2c;border-radius:8px;padding:13px 9px;text-align:center;min-height:95px;display:flex;flex-direction:column;justify-content:center}
+.terminal-screen>span:first-child{font-size:12px;font-weight:750}
+.terminal-screen strong{font-size:27px;font-variant-numeric:tabular-nums;line-height:1.4}
+#terminal-status{font-size:11px;font-weight:600;line-height:1.3}
+.terminal-screen.accepted{background:#c9ebcb}
+.terminal-keys{display:grid;grid-template-columns:repeat(3,1fr);grid-gap:7px;margin:14px 12px 0}
+.terminal-keys i{height:8px;border-radius:4px;background:#657982}
+.terminal-keys i:last-child{background:#7dae77}
+.bank-card{display:flex;flex-direction:column;align-items:flex-start;text-align:left;background:#b64131;color:white;border:2px solid #903325;border-radius:14px;padding:16px 21px;width:275px;max-width:100%;margin:0 auto;min-height:144px;box-shadow:0 6px 18px rgba(58,38,33,.12);transition:transform 270ms cubic-bezier(.23,1,.32,1),opacity 200ms ease}
+.bank-card.tapped{transform:translateY(-16px) rotate(-4deg);opacity:.85}
+.bank-card:disabled{opacity:.85}
+.bank-card strong{font-size:15px;margin-top:8px}
+.bank-card>span:last-child{font-size:12px;margin-top:11px;font-weight:600;letter-spacing:.04em}
+.card-digits{font-size:15px;margin-top:4px;font-variant-numeric:tabular-nums}
+.card-chip{display:block;width:32px;height:22px;border:1px solid #e6bf68;background:#eed491;border-radius:5px;position:relative}
+.card-chip:before{content:"";position:absolute;left:8px;right:8px;top:0;bottom:0;border-left:1px solid #b99c50;border-right:1px solid #b99c50}
+.card-help{text-align:center;margin:10px 0 20px}
+.money-total{font-size:36px;margin:3px 0 13px}
+.payment-tabs{margin-bottom:18px}
+@media(min-width:1450px){.table-sprite{width:120px;height:120px}.table-top{padding:12px}}
+@media(max-width:1100px){.topbar{margin-bottom:17px}.restaurant-logo{width:150px;height:75px}.view-salle .table-grid{grid-gap:7px 10px}.table-sprite{width:88px;height:88px}.floor{padding:15px}.table-number{font-size:15px}}
+@media(max-width:900px) and (min-width:651px){.view-salle .table-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.view-salle .welcome-strip{display:none}.table-sprite{width:78px;height:78px}.view-salle .side-panel .empty{padding:0}.view-salle .side-panel .empty-plate{width:66px;height:66px}}
+@media(max-height:780px) and (min-width:651px){.view-salle .welcome-strip{display:none}.table-sprite{width:78px;height:78px}.table-top{padding:6px 4px}.table-grid{grid-gap:8px}.app-footer{margin:8px 0}.view-salle .side-panel .empty-plate{width:60px;height:60px;margin:9px auto}.view-salle .side-panel .empty p{font-size:14px}.topbar{margin-bottom:16px}.heading h2{font-size:25px}}
+@media(max-width:800px){.header-right{display:block}.header-right .network{display:none}.restaurant-identity h1{max-width:210px}.restaurant-logo{width:124px;height:62px}.sound-toggle{font-size:11px;min-height:36px;padding:5px 7px}.view-salle .floor-label{font-size:12px}.workspace>.heading .btn{font-size:12px}}
+@media(max-width:650px){.app-shell{padding-bottom:76px}.rail{height:76px;overflow:visible}.main-shell{height:100%}.topbar{padding:6px 0 10px;margin-bottom:15px}.restaurant-logo{width:105px;height:53px;margin-right:10px}.restaurant-identity h1{font-size:15px;max-width:140px}.header-right{margin-left:8px}.workspace>.heading{margin-bottom:12px}.workspace>.heading h2{font-size:22px}.workspace>.heading p{font-size:13px}.workspace>.split{display:grid;grid-template-columns:1fr;grid-template-rows:minmax(220px,1fr) minmax(175px,.7fr);grid-gap:13px}.view-salle .floor{padding:10px 9px}.view-salle .table-grid{grid-template-columns:repeat(3,minmax(0,1fr));grid-gap:4px 7px;align-items:center}.table-sprite{width:64px;height:64px}.table-top{padding:3px 1px 5px;border-radius:12px}.table-number{font-size:13px}.table-state{font-size:12px}.table-seats{font-size:12px;margin-top:2px}.view-salle .floor-label{font-size:12px;margin-bottom:3px}.view-salle .legend{font-size:12px;margin-bottom:5px}.view-salle .legend span{margin-right:8px;margin-bottom:4px}.view-salle .side-panel{padding:14px 18px}.view-salle .side-panel .empty,.view-salle .welcome-strip{display:none}.view-salle .side-panel .panel-title{margin-bottom:10px}.view-salle .side-panel .status-line{margin:6px 0}.view-salle .side-panel .stepper{margin:8px 0}.view-salle .side-panel .divider{margin:12px 0}.view-salle .side-panel .hint{font-size:12px;margin-top:9px}.view-salle .side-panel .btn{min-height:42px;padding:9px 13px}.view-commande .split{grid-template-rows:minmax(180px,1fr) minmax(200px,1fr)}.view-commande .table-select{margin-bottom:12px}.view-commande .table-select select{min-height:42px;padding-top:8px;padding-bottom:8px}.view-commande .categories{margin-bottom:10px}.view-commande .category{min-height:36px;font-size:12px;padding:5px 9px}.view-commande .menu-grid{grid-gap:8px}.view-commande .dish{min-height:118px;padding:10px 7px}.view-commande .dish-emoji{font-size:36px;margin-bottom:5px}.view-commande .dish-name{font-size:13px}.view-commande .dish-price{font-size:12px}.view-commande .side-panel{padding:16px 18px}.app-footer{display:none}.workspace .heading .btn{padding:7px 10px;min-height:40px}.sound-toggle{font-size:12px;min-height:34px}.toast{bottom:88px}}
+@media(max-height:620px){.topbar{padding:4px 0 8px;margin-bottom:10px}.restaurant-logo{height:48px;width:100px}.workspace>.heading h2{font-size:21px}.workspace>.heading p{font-size:12px}.workspace>.heading{margin-bottom:10px}.table-sprite{width:52px;height:52px}.table-seats{display:none}.app-footer{display:none}}
+@media(prefers-reduced-motion:reduce){.bank-card{transition:opacity 150ms ease}.bank-card.tapped{transform:none}}
+@media print{html,body{width:auto;height:auto;overflow:visible}.receipt{border:1px solid #000!important;padding:4mm!important;max-width:85mm!important;position:relative;overflow:visible;box-decoration-break:clone;-webkit-box-decoration-break:clone;print-color-adjust:economy;-webkit-print-color-adjust:economy}.receipt.paper-a4 .cut-label{display:none;text-align:center;font-size:8pt;line-height:1.2;margin-bottom:3mm;color:#000}.receipt.paper-58,.receipt.paper-80{border:none!important;padding:0!important}.receipt.paper-58{max-width:48mm!important}.receipt.paper-80{max-width:70mm!important}.receipt-logo{max-width:100%;width:65mm;margin-bottom:3mm;filter:none;image-rendering:pixelated}.receipt-title h3{font-size:13pt}.receipt-dish{width:12mm;height:12mm;margin-right:2mm}.receipt.paper-58 .receipt-dish{width:9mm;height:9mm}.receipt-title,.receipt-total,.receipt-thanks{border-color:#000!important}.receipt-line{color:#000}.receipt-title p,.receipt-thanks{font-size:9pt}.receipt-total{font-size:16pt!important}}

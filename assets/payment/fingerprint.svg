@@ -1,0 +1,28 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="50.5" height="51.5" viewBox="0 0 50.5 51.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="finger-print-reader">
+<g filter="url(#filter0_i_0_158)">
+<path d="M44.8744 1.25H5.62557C3.20901 1.25 1.25 3.24982 1.25 5.71673V45.7833C1.25 48.2502 3.20901 50.25 5.62557 50.25H44.8744C47.291 50.25 49.25 48.2502 49.25 45.7833V5.71673C49.25 3.24982 47.291 1.25 44.8744 1.25Z" fill="#252525"/>
+</g>
+<path d="M44.8744 1.25H5.62557C3.20901 1.25 1.25 3.24982 1.25 5.71673V45.7833C1.25 48.2502 3.20901 50.25 5.62557 50.25H44.8744C47.291 50.25 49.25 48.2502 49.25 45.7833V5.71673C49.25 3.24982 47.291 1.25 44.8744 1.25Z" stroke="url(#paint0_linear_0_158)" stroke-width="2.5" stroke-miterlimit="10"/>
+</g>
+<defs>
+<filter id="filter0_i_0_158" x="0" y="0" width="50.5" height="51.5" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="9"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.55 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_158"/>
+</filter>
+<linearGradient id="paint0_linear_0_158" x1="1.14479" y1="25.3528" x2="52.2621" y2="25.3528" gradientUnits="userSpaceOnUse">
+<stop stop-color="#818181"/>
+<stop offset="0.207602" stop-color="#CBCBCB"/>
+<stop offset="0.367059" stop-color="#DBDBDB"/>
+<stop offset="0.603054" stop-color="#E2E2E2"/>
+<stop offset="0.768131" stop-color="#C4C4C4"/>
+<stop offset="1" stop-color="#797979"/>
+</linearGradient>
+</defs>
+</svg>

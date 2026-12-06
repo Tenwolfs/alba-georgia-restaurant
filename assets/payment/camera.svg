@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="camera">
+<circle id="circle" cx="10.5" cy="10.5" r="10.5" fill="#1F1F1F"/>
+<circle id="circle_2" cx="10.5" cy="10.5" r="3.9375" fill="#6A78A9"/>
+<circle id="circle_3" cx="9.1875" cy="9.1875" r="0.65625" fill="white"/>
+<g id="camera_2">
+<mask id="mask0_0_149" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="6" y="6" width="9" height="9">
+<circle id="circle_4" cx="10.5" cy="10.5" r="3.9375" fill="#6A78A9"/>
+</mask>
+<g mask="url(#mask0_0_149)">
+<circle id="circle_5" cx="16.4062" cy="13.7812" r="6.5625" fill="white" fill-opacity="0.2"/>
+</g>
+</g>
+<circle id="dimm" opacity="0.5" cx="10.5" cy="10.5" r="10.5" fill="#0C0C0C"/>
+</g>
+</svg>

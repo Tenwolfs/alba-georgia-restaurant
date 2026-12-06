@@ -1,0 +1,11 @@
+Alba & Georgia Restaurant
+
+Terminal illustration and UI adapted from Payment Terminal Device UI (Community), user-supplied Figma file:
+https://www.figma.com/design/IHO1ZxQXpIFaW9gk4YwkS2/
+File notes credit the Saturn 1000 mockup to @dusanpohanka. Node references and adaptation notes are recorded in the source documentation.
+
+Work Sans and Baloo 2: Google Fonts, SIL Open Font License. License texts are included beside the font files in assets/payment/.
+
+Onion and olive ingredient graphics: Twemoji (jdecked/twemoji), licensed CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . These two SVGs are included unchanged to support iOS 12. Source: https://github.com/jdecked/twemoji . License text in assets/emoji/.
+
+Bistro logo and application icon: generated for this project using the built-in image generation tool from the user's visual direction.
